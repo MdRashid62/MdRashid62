@@ -1,6 +1,6 @@
 <!-- ═══════════════════════════  HEADER  ═══════════════════════════ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1C1A14,100:D4AF37&height=220&section=header&text=Muhammad%20Rashid&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=Web%20Developer%20%E2%80%A2%20Tech%20Enthusiast&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="Muhammad Rashid, Web Developer and Tech Enthusiast"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1C1A14,100:D4AF37&height=220&section=header&text=Muhammad%20Rashid&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=Web%20Developer%20%E2%80%A2%20Tech%20Enthusiast&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="Muhammad Rashid, Software Engineer and Tech Enthusiast"/>
 </p>
 
 <p align="center">
